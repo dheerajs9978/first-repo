@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Alex — Senior Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Alex, a Senior Software Engineer specializing in high-performance web products, clean architectural layouts, React, TypeScript, and Node.js.">
+  <meta name="keywords" content="Software Engineer, Portfolio, Developer, React, TypeScript, Node.js, Frontend, Vercel, Linear, Web Development">
+  <meta name="author" content="Alex">
+  
+  <!-- Open Graph / Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alex — Senior Software Engineer">
+  <meta property="og:description" content="Portfolio of Alex. Building clean architectures and premium developer experiences.">
+  
+  <!-- Google Fonts Preconnect and Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/globals.css">
+  
+  <!-- Early Theme Setter to prevent Flash of Light on dark-mode launch -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="navbar-container">
+    <div class="container navbar">
+      <a href="#" class="logo" id="nav-logo">alex.dev</a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="#work" id="nav-link-work">work</a>
+          <a href="#skills" id="nav-link-skills">skills</a>
+          <a href="#experience" id="nav-link-experience">experience</a>
+          <a href="#contact" id="nav-link-contact">contact</a>
+        </nav>
+        
+        <!-- Minimal Theme Switcher -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch theme">
+          <svg viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="hero-section stagger-container">
+      <div class="tagline-container animate-on-scroll" id="tagline-badge">
+        <span class="pulse-dot"></span>
+        <span class="tagline">available for work · 2026</span>
+      </div>
+      
+      <h1 class="hero-title animate-on-scroll" id="hero-heading">
+        Software engineer <br>
+        <em>who ships things.</em>
+      </h1>
+      
+      <p class="hero-bio animate-on-scroll" id="hero-description">
+        I build fast, accessible web applications with React, TypeScript, and Node.js. Focused on clean architecture, developer experience, and products people love.
+      </p>
+      
+      <div class="hero-cta animate-on-scroll" id="hero-actions">
+        <a href="mailto:alex@example.com" class="btn-primary" id="btn-email">Get in touch</a>
+        <a href="#work" class="btn-secondary" id="btn-work">View work</a>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Selected Work / Projects Section -->
+    <section id="work">
+      <p class="section-tag animate-on-scroll">Selected work</p>
+      
+      <div class="projects-list stagger-container">
+        <!-- Project 1 -->
+        <a href="https://github.com/alexdev/cascade" target="_blank" rel="noreferrer" class="project-item animate-on-scroll" id="project-cascade">
+          <div>
+            <h3 class="project-title">Cascade — Real-time Dashboard</h3>
+            <p class="project-description">Live ops monitoring dashboard handling 50k+ events/min. Built with React, WebSockets, and Recharts. Cut incident response time by 40%.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">Recharts</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="https://github.com/alexdev/folio" target="_blank" rel="noreferrer" class="project-item animate-on-scroll" id="project-folio">
+          <div>
+            <h3 class="project-title">Folio — Portfolio Builder</h3>
+            <p class="project-description">A no-code tool for engineers to publish beautiful portfolios in minutes. 3,000+ active users, fully open-source.</p>
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Prisma</span>
+              <span class="tag">Vercel</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <!-- Project 3 -->
+        <a href="https://github.com/alexdev/relay" target="_blank" rel="noreferrer" class="project-item animate-on-scroll" id="project-relay">
+          <div>
+            <h3 class="project-title">Relay — Async Communication</h3>
+            <p class="project-description">Slack meets Notion — async standup threads with rich embeds and AI-generated summaries. Acquired in 2024.</p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">React</span>
+              <span class="tag">OpenAI</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section id="skills">
+      <p class="section-tag animate-on-scroll">Skills & tools</p>
+      
+      <div class="skills-grid stagger-container">
+        <!-- Skill 1 -->
+        <div class="skill-card animate-on-scroll" id="skill-react">
+          <h4 class="skill-name">React</h4>
+          <span class="skill-type">Frontend</span>
+        </div>
+        <!-- Skill 2 -->
+        <div class="skill-card animate-on-scroll" id="skill-typescript">
+          <h4 class="skill-name">TypeScript</h4>
+          <span class="skill-type">Language</span>
+        </div>
+        <!-- Skill 3 -->
+        <div class="skill-card animate-on-scroll" id="skill-nodejs">
+          <h4 class="skill-name">Node.js</h4>
+          <span class="skill-type">Backend</span>
+        </div>
+        <!-- Skill 4 -->
+        <div class="skill-card animate-on-scroll" id="skill-postgresql">
+          <h4 class="skill-name">PostgreSQL</h4>
+          <span class="skill-type">Database</span>
+        </div>
+        <!-- Skill 5 -->
+        <div class="skill-card animate-on-scroll" id="skill-framer">
+          <h4 class="skill-name">Framer Motion</h4>
+          <span class="skill-type">Animation</span>
+        </div>
+        <!-- Skill 6 -->
+        <div class="skill-card animate-on-scroll" id="skill-docker">
+          <h4 class="skill-name">Docker</h4>
+          <span class="skill-type">DevOps</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience">
+      <p class="section-tag animate-on-scroll">Experience</p>
+      
+      <div class="experience-list stagger-container">
+        <!-- Experience 1 -->
+        <div class="experience-item animate-on-scroll" id="exp-vercel">
+          <span class="experience-period">2023 – now</span>
+          <div>
+            <h3 class="experience-role">Senior Frontend Engineer</h3>
+            <div class="experience-company">Vercel · Remote</div>
+            <p class="experience-detail">Leading the DX team. Rebuilt the project dashboard, improving p95 load times by 3×. Mentoring 4 junior engineers.</p>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-item animate-on-scroll" id="exp-linear">
+          <span class="experience-period">2021 – 2023</span>
+          <div>
+            <h3 class="experience-role">Full-stack Engineer</h3>
+            <div class="experience-company">Linear · San Francisco</div>
+            <p class="experience-detail">Shipped the GitHub sync feature used by 80% of Linear's paid base. Owned the notifications pipeline.</p>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="experience-item animate-on-scroll" id="exp-shopify">
+          <span class="experience-period">2019 – 2021</span>
+          <div>
+            <h3 class="experience-role">Software Engineer</h3>
+            <div class="experience-company">Shopify · Ottawa</div>
+            <p class="experience-detail">Built merchant analytics tools in React and Ruby on Rails. Reduced checkout abandonment by 12% through A/B testing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get in touch / Contact Section -->
+    <section id="contact">
+      <p class="section-tag animate-on-scroll">Get in touch</p>
+      
+      <div class="contact-list stagger-container">
+        <!-- Contact 1 -->
+        <a href="mailto:alex@example.com" class="contact-item animate-on-scroll" id="contact-email">
+          <span class="contact-platform">Email</span>
+          <span class="contact-handle">alex@example.com</span>
+        </a>
+        <!-- Contact 2 -->
+        <a href="https://github.com/alexdev" target="_blank" rel="noreferrer" class="contact-item animate-on-scroll" id="contact-github">
+          <span class="contact-platform">GitHub</span>
+          <span class="contact-handle">@alexdev</span>
+        </a>
+        <!-- Contact 3 -->
+        <a href="https://linkedin.com/in/alexdev" target="_blank" rel="noreferrer" class="contact-item animate-on-scroll" id="contact-linkedin">
+          <span class="contact-platform">LinkedIn</span>
+          <span class="contact-handle">in/alexdev</span>
+        </a>
+        <!-- Contact 4 -->
+        <a href="https://x.com/alexbuilds" target="_blank" rel="noreferrer" class="contact-item animate-on-scroll" id="contact-twitter">
+          <span class="contact-platform">Twitter / X</span>
+          <span class="contact-handle">@alexbuilds</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky/Clean Footer -->
+  <footer class="site-footer container">
+    <p>© 2026 alex.dev · crafted in premium vanilla</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
